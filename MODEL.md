@@ -57,7 +57,7 @@ Each row gives the probability *g*<sub>z</sub>(*x*) of a move of *x* ticks in re
 **Adverse selection** means a fill tends to precede a move against the trader. We vary its strength *α* from 0 to 1 by conditioning the price move on the incoming order.
 
 ```math
-P(D=x \mid U=u,z) = g_z(x)\bigl(1+\alpha u\,\operatorname{sgn}(x)\bigr)
+P(D=x \mid U=u,z) = g_z(x)\bigl(1+\alpha u\,\text{sgn}(x)\bigr)
 ```
 
 At zero, orders and moves are independent. At one, after an incoming sell, any nonzero move is down. Symmetric order directions cancel the tilt on average, keeping the base distribution unchanged. The price has zero expected change overall, yet a filled bid can predict a loss.
